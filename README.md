@@ -42,6 +42,6 @@ Also: [InvestWise](https://github.com/iteshxt/InvestWise) (multi-agent stock res
 ![Docker](https://img.shields.io/badge/Docker-1f2328?style=flat-square&logo=docker&logoColor=2496ED)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=iteshxt&show_icons=true&hide_border=true&hide_title=true&theme=github_dark&bg_color=0d1117&card_width=420" />
-  <img src="https://github-readme-stats.vercel.app/api?username=iteshxt&show_icons=true&hide_border=true&hide_title=true&theme=default&card_width=420" alt="GitHub stats for iteshxt" />
+  <source media="(prefers-color-scheme: dark)" srcset="stats/stats-dark.svg" />
+  <img src="stats/stats-light.svg" alt="GitHub stats: 1,344 commits in the last year, 11 models on Hugging Face, languages" />
 </picture>
