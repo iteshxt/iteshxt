@@ -3,8 +3,8 @@
 .row{opacity:0;animation:fade .4s ease-in-out forwards}
 .ring{stroke-dasharray:326.7;stroke-dashoffset:326.7;animation:fill 1.2s ease-out .3s forwards}
 @keyframes fade{to{opacity:1}}
-@keyframes fill{to{stroke-dashoffset:162.5}}
-@media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}.ring{animation:none;stroke-dashoffset:162.5}}
+@keyframes fill{to{stroke-dashoffset:162.9}}
+@media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}.ring{animation:none;stroke-dashoffset:162.9}}
 </style>
 <rect x="0.5" y="0.5" width="839" height="235" rx="8" fill="#0d1117" stroke="#3d444d"/>
 <g class="row" style="animation-delay:150ms" transform="translate(28 38)">
