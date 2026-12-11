@@ -3,8 +3,8 @@
 .row{opacity:0;animation:fade .4s ease-in-out forwards}
 .ring{stroke-dasharray:326.7;stroke-dashoffset:326.7;animation:fill 1.2s ease-out .3s forwards}
 @keyframes fade{to{opacity:1}}
-@keyframes fill{to{stroke-dashoffset:164.7}}
-@media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}.ring{animation:none;stroke-dashoffset:164.7}}
+@keyframes fill{to{stroke-dashoffset:165.1}}
+@media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}.ring{animation:none;stroke-dashoffset:165.1}}
 </style>
 <rect x="0.5" y="0.5" width="839" height="235" rx="8" fill="#0d1117" stroke="#3d444d"/>
 <g class="row" style="animation-delay:150ms" transform="translate(28 38)">
@@ -36,7 +36,7 @@
 <circle class="ring" cx="690" cy="92" r="52" fill="none" stroke="#4493f8" stroke-width="8" stroke-linecap="round" transform="rotate(-90 690 92)"/>
 <text x="690" y="94" text-anchor="middle" font-size="26" font-weight="600" fill="#e6edf3">183</text>
 <text x="690" y="112" text-anchor="middle" font-size="11" fill="#9198a1">active days</text>
-<text x="690" y="170" text-anchor="middle" font-size="12" fill="#9198a1">in the last year (50%)</text>
+<text x="690" y="170" text-anchor="middle" font-size="12" fill="#9198a1">in the last year (49%)</text>
 <clipPath id="bar"><rect x="28" y="196" width="784" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)"><rect x="28" y="196" width="784" height="8" fill="#21262d"/>
 <rect x="28.0" y="196" width="432.7" height="8" fill="#3178c6"/>
